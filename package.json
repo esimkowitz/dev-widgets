@@ -17,11 +17,11 @@
   },
   "devDependencies": {
     "@tailwindcss/cli": "^4.3.5",
-    "concurrently": "^10.0.7",
+    "concurrently": "^10.1.0",
     "daisyui": "^5.8.3",
     "husky": "^9.1.7",
-    "lint-staged": "^17.6.3",
-    "oxfmt": "^0.80.0",
+    "lint-staged": "^17.7.0",
+    "oxfmt": "^0.82.0",
     "tailwindcss": "^4.3.5"
   },
   "lint-staged": {
