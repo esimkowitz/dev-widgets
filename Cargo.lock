@@ -4130,9 +4130,9 @@ dependencies = [
 
 [[package]]
 name = "qrcode-generator"
-version = "6.1.2"
+version = "6.1.3"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "892685c7a313d378de4d0897f7c5be347f296933913219201b8320aca5a5fee1"
+checksum = "0f778f4fe3923d82e131cf7aaae5ed4b698439d7dc4fe7936ba650aca617dd0f"
 
 [[package]]
 name = "quick-error"
